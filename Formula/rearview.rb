@@ -3,20 +3,20 @@
 class Rearview < Formula
   desc "Browse and search Claude Code, Codex, OpenCode, Kimi, Pi and OMP history"
   homepage "https://github.com/astral303/rearview"
-  version "0.6.1"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/astral303/rearview/releases/download/v0.6.1/rearview-darwin-arm64.tar.gz"
-      sha256 "53668c350df0a66478b0e67f1537fbdeab4e85908d2f6e62c620061d7b4f7418"
+      url "https://github.com/astral303/rearview/releases/download/v0.7.0/rearview-darwin-arm64.tar.gz"
+      sha256 "f1f0cb52b49f5e6f1b10128bdebfd7a1fe36621308397526cbf1d365f39e2d67"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/astral303/rearview/releases/download/v0.6.1/rearview-linux-amd64.tar.gz"
-      sha256 "59f08d8af37928dacb99665bb5079c9a533c48046fa0f5d4a26707afdc47fac9"
+      url "https://github.com/astral303/rearview/releases/download/v0.7.0/rearview-linux-amd64.tar.gz"
+      sha256 "72c1f8bdf6ebdd25abd9cc6b0e29cbc7aad1de54ff41111d79bf774754fcd864"
     end
   end
 
